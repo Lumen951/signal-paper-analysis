@@ -1,0 +1,187 @@
+/**
+ * Home Page Styles - Rams Design Principles
+ *
+ * Color Palette (STRICT):
+ * - Background: #FFFFFF, #F5F5F5
+ * - Text: #333333, #666666, #999999
+ * - Active: #FF4400 (ONLY for active/hover states)
+ * - Border: #E0E0E0, #CCCCCC
+ *
+ * Design Constraints:
+ * - NO gradients
+ * - NO box shadows
+ * - NO border-radius > 2px
+ * - Clean grid-based layouts
+ * - Generous whitespace
+ * - Helvetica Neue or Arial typography
+ */
+
+.main {
+  min-height: 100vh;
+  padding: 40px 20px;
+  background-color: #FFFFFF;
+}
+
+.container {
+  max-width: 1400px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+/* Header Section */
+.header {
+  text-align: center;
+  margin-bottom: 48px;
+}
+
+.title {
+  font-family: 'Helvetica Neue', Arial, sans-serif;
+  font-size: 32px;
+  font-weight: 400;
+  color: #333333;
+  margin: 0 0 12px 0;
+  letter-spacing: -0.5px;
+}
+
+.subtitle {
+  font-family: 'Helvetica Neue', Arial, sans-serif;
+  font-size: 16px;
+  font-weight: 300;
+  color: #666666;
+  margin: 0;
+  line-height: 1.5;
+}
+
+/* Loading State */
+.loadingContainer {
+  margin-top: 48px;
+  padding: 40px;
+  text-align: center;
+  background-color: #F5F5F5;
+  border: 1px solid #E0E0E0;
+}
+
+/* Error State */
+.errorContainer {
+  margin-top: 32px;
+}
+
+/* Results Section */
+.resultsSection {
+  margin-top: 48px;
+}
+
+/* Metadata Display */
+.metadata {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 24px;
+  padding: 16px;
+  background-color: #F5F5F5;
+  border: 1px solid #E0E0E0;
+}
+
+.metaText {
+  font-family: 'Helvetica Neue', Arial, sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+  color: #666666;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.metaSeparator {
+  font-size: 12px;
+  color: #CCCCCC;
+}
+
+/* Graph Wrapper */
+.graphWrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 24px;
+  background-color: #FFFFFF;
+  border: 1px solid #E0E0E0;
+}
+
+/* Empty State */
+.emptyState {
+  margin-top: 48px;
+  padding: 64px 40px;
+  text-align: center;
+  background-color: #F5F5F5;
+  border: 1px solid #E0E0E0;
+}
+
+.emptyMessage {
+  font-family: 'Helvetica Neue', Arial, sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  color: #333333;
+  margin: 0 0 12px 0;
+}
+
+.emptyHint {
+  font-family: 'Helvetica Neue', Arial, sans-serif;
+  font-size: 14px;
+  font-weight: 300;
+  color: #666666;
+  margin: 0;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .main {
+    padding: 24px 16px;
+  }
+
+  .header {
+    margin-bottom: 32px;
+  }
+
+  .title {
+    font-size: 24px;
+  }
+
+  .subtitle {
+    font-size: 14px;
+  }
+
+  .metadata {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .metaSeparator {
+    display: none;
+  }
+
+  .graphWrapper {
+    padding: 16px;
+  }
+
+  .emptyState {
+    padding: 40px 24px;
+  }
+}
+
+@media (max-width: 480px) {
+  .title {
+    font-size: 20px;
+  }
+
+  .subtitle {
+    font-size: 13px;
+  }
+
+  .loadingContainer {
+    padding: 24px;
+  }
+
+  .graphWrapper {
+    padding: 8px;
+  }
+}

@@ -1,0 +1,89 @@
+/**
+ * ErrorMessage Styles - Rams-compliant
+ *
+ * Design Rules:
+ * - Colors: White (#FFF), Gray (#333, #666, #999, #CCC), Orange (#FF4400)
+ * - Orange border-left for error emphasis (honest communication)
+ * - No gradients
+ * - No shadows
+ * - Grid-based layout (8px base unit)
+ * - Generous whitespace
+ * - border-radius: 0 (no rounded corners)
+ *
+ * Principle 6: "Good design is honest"
+ * - Clearly communicate errors to users
+ * - Orange accent used appropriately for error emphasis
+ */
+
+.error {
+  background-color: #F5F5F5;
+  border-left: 4px solid #FF4400; /* Orange for error emphasis */
+  padding: 16px 24px;
+  margin: 16px 0;
+  max-width: 600px;
+}
+
+/* Message text: Clear, readable */
+.message {
+  margin: 0 0 16px 0;
+  font-size: 14px;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+  color: #333333;
+  line-height: 1.6;
+}
+
+/* Actions container: Horizontal button layout */
+.actions {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+/* Primary button (Retry): Matches SearchBar button style */
+.button {
+  padding: 10px 20px;
+  font-size: 13px;
+  font-weight: 500;
+  color: #FFFFFF;
+  background-color: #333333;
+  border: none;
+  border-radius: 0;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
+
+.button:hover {
+  background-color: #555555;
+}
+
+.button:active {
+  background-color: #FF4400;
+}
+
+/* Secondary button (Dismiss): Transparent with border */
+.buttonSecondary {
+  padding: 10px 20px;
+  font-size: 13px;
+  font-weight: 500;
+  color: #666666;
+  background-color: transparent;
+  border: 1px solid #CCCCCC;
+  border-radius: 0;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
+
+.buttonSecondary:hover {
+  color: #333333;
+  border-color: #999999;
+}
+
+.buttonSecondary:active {
+  color: #FFFFFF;
+  background-color: #333333;
+  border-color: #333333;
+}

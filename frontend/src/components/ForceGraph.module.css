@@ -1,0 +1,20 @@
+/**
+ * ForceGraph Component Styles - Rams-compliant
+ *
+ * Design Rules:
+ * - Colors: White (#FFFFFF), Gray borders (#CCCCCC)
+ * - NO gradients
+ * - NO shadows
+ * - Clean, minimal container
+ * - Generous whitespace
+ */
+
+.graphContainer {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #FFFFFF;
+  border: 1px solid #CCCCCC;
+  overflow: hidden;
+}
